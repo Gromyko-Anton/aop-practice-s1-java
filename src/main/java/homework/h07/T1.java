@@ -1,10 +1,10 @@
 package homework.h07;
 
-// 412. Fizz Buzz
-// https://leetcode.com/problems/fizz-buzz/
 import java.util.ArrayList;
 import java.util.List;
 
+// 412. Fizz Buzz
+// https://leetcode.com/problems/fizz-buzz/
 public class T1 {
     public List<String> fizzBuzz(int n) {
         List<String> result = new ArrayList<>();

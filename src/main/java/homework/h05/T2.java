@@ -1,9 +1,9 @@
 package homework.h05;
 
-// 977. Squares of a Sorted Array
-// https://leetcode.com/problems/squares-of-a-sorted-array/
 import java.util.Arrays;
 
+// 977. Squares of a Sorted Array
+// https://leetcode.com/problems/squares-of-a-sorted-array/
 public class T2 {
     public int[] sortedSquares(int[] nums) {
         int n = nums.length;

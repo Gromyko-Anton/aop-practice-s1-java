@@ -1,11 +1,11 @@
 package homework.h08;
 
-// 2824. Count Pairs Whose Sum is Less than Target
-// https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 
+// 2824. Count Pairs Whose Sum is Less than Target
+// https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
 public class T2 {
     public int countPairs(List<Integer> nums, int target) {
         Collections.sort(nums);
